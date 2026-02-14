@@ -1,0 +1,41 @@
+El principal problema que tendríamos en este proyecto seria que se desea
+saber de alguna manera automatizada si el asegurado, cuenta con espos@, o
+si bien tiene hijos, debido a que de esta manera se identifica si el segura
+tendría un recargo, además se valida la edad tanto del asegurado como la de
+la pareja, y cantidad de hijos, podemos ver que el funcionamiento mediante
+condiciones esta expresado y funcionara de manera correcta siempre y
+cuando la persona sea mayor a 18, debido a que no se cuenta con una
+validación si la persona es menor de 18 años, los cual afectaría el
+funcionamiento de la condiciones, por lo que siento que seria necesario
+colocar una condición else donde los asegurados sean menores de edad,
+además de que se podría validar el mismo caso con la pareja pero si
+analizamos un menor de edad no estaría casado, por lo que no seria
+necesario, podemos ver que en este programa se evalúa diferentes
+porcentajes de recargo en la cuota inicial que como se puede ver en el
+programa esta declarada como un valor de 2000 exactos, el problema yo lo
+resolví mediante if, else if, para validar si el asegurado al colocar su edad
+estaba en el rango designado para aplicar cierto porcentaje de recargo, el
+problema que me tope, o bueno no problema pero yo lo vi como una manera
+en la que una persona se puede llegar a confundir fue en la variable recargo,
+que como se puede visualizar solamente hay una, por lo que yo para la hora de
+que termine el ciclo if o else if en el primer caso que es el asegurado, no se
+necesite reiniciar la variable recargo a 0 bien igualarla a 0, ya que esto puede
+ser algo confuso, por lo que yo opte por declaras 2 variables más como
+“recargo_conyuge” y “recargo_hijos”, de esta manera a la hora de validar
+nuevamente la edad pero esta vez del cónyuge y la cantidad de hijos, si en
+caso tuviera, no se necesite igualar nuevamente la variable sino, la variable
+que fue utilizada para realizar ese cálculo, pueda ser utilizado como bien
+podría ser imprimir cada recargo que se obtuvo con respecto al asegurado,
+cónyuge e hijos, de esta manera la variable almacena ese valor que puede
+llegar a ser mostrado para ver que recargo fue mayor, además quisiera recalcar
+que en el inicio del programa ejecuta una validación si la persona cuenta con
+pareja e hijos por lo que no esta condicionada a que siempre se realicen esos
+cálculos, pero todo depende del dato que ingrese el asegurado, de esta
+manera se logro obtener un buen programa que permite validar edad del
+asegurado así como su edad y los recargos que puede llegar a tener, además
+de que este programa también realiza el calculo si en caso cuenta con pareja e
+hijos, este programa se puede llegar a reducir y llegar a una buena estructura
+de código limpio, los principales casos que hacen que cambien el valor de la
+cotización son las edades que ingresan y el precio base, debido a que de esta
+manera se realiza el cálculo de la cotización y varía dependiendo de los
+porcentajes que le apliquen al programa.

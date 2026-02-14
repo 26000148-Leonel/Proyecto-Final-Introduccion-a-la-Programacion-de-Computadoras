@@ -1,0 +1,62 @@
+Algoritmo
+1. Definir el precio base.
+2. Definir los porcentajes de recargo por edad del asegurado.
+3. Definir los porcentajes de recargo por edad del cónyuge.
+4. Definir el porcentaje de recargo por la cantidad de hijos.
+5. Declarar variables a utilizar durante la ejecución del programa.
+6. Solicitar al asegurado su nombre.
+7. Solicitar al asegurado su edad.
+8. Declarar la edad del asegurado como un tipo de dato int.
+9. Consultar al asegurado si se encuentra casado.
+10. Si el asegurado si se encuentra casado consultar la edad del cónyuge.
+11.Declarar la edad del cónyuge como un tipo de datos int.
+12. Si no está casado seguir con el siguiente paso.
+13.Consultar al asegurado si tiene hijos.
+14. Si tiene hijos, consultar cuantos hijos tiene.
+15.Declarar la cantidad de hijos como un tipo de dato int.
+16. Si no tiene hijos seguir con el siguiente paso.
+17. Validar si el asegurado tiene una edad mayor o igual a 18 años, pero
+menor a 25 años.
+18. Si en caso el asegurado esta en ese rango, al precio inicial se le realiza
+un recargo del 10% sobre el precio base inicial.
+19. Se suma el recargo al recargo total.
+20. Si en caso no cumple esta condición, pasar a la siguiente.
+21. Validar si el asegurado tiene una edad mayor o igual a 25 años, pero
+menor a 50 años.
+22. Si en caso el asegurado está en ese rango, al precio inicial se le realiza
+un recargo del 20% sobre el precio base inicial.
+23. Se suma el recargo al recargo total.
+24. Si en caso no cumple esta condición, pasar a la siguiente.
+25. Validar si el asegurado tiene una edad mayor o igual a 50 años.
+26. Si en caso el asegurado está en ese rango, al precio inicial se le realiza
+un recargo del 30% sobre el precio base inicial.
+27. Se suma el recargo al recargo total.
+28. Se cierra condiciones para el asegurado.
+29. Se declara una nueva variable para el recargo de la cónyuge inicializada
+en 0.
+30. Validar si el cónyuge tiene una edad mayor o igual a 18 años, pero
+menor a 25 años.
+31. Si en caso el cónyuge está en ese rango, al precio inicial se le realiza un
+recargo del 10% sobre el precio base inicial.
+32. Se suma el recargo del cónyuge al recargo total.
+33. Si en caso no cumple esta condición, pasar a la siguiente.
+34. Validar si el cónyuge tiene una edad mayor o igual a 25 años, pero
+menor a 50 años.
+35. Si en caso el cónyuge está en ese rango, al precio inicial se le realiza un
+recargo del 20% sobre el precio base inicial.
+36. Se suma el recargo del cónyuge al recargo total.
+37. Si en caso no cumple esta condición, pasar a la siguiente.
+38. Validar si el cónyuge tiene una edad mayor o igual a 50 años.
+39. Si en caso el cónyuge está en ese rango, al precio inicial se le realiza un
+recargo del 30% sobre el precio base inicial.
+40. Se suma el recargo del cónyuge al recargo total.
+41. Se cierra condiciones para el cónyuge.
+42. Se declara una variable para el recargo de los hijos y se inicializa en 0.
+43. Si el asegurado tiene hijos.
+44. Se suma un 20% del precio inicial por cada hijo.
+45. Se suma el recargo de los hijos al recargo total.
+46. Se suma al precio final el recargo total y el precio base.
+47. Se imprime el nombre del asegurado.
+48. Se imprime el recargo total.
+49. Se imprime el precio final.
+50. Se cierra programa.
